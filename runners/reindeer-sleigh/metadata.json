@@ -1,0 +1,20 @@
+{
+  "author": "Takuto Nakamura (Kyome22)",
+  "displayName": {
+    "en": "Reindeer Sleigh",
+    "de": "Rentierschlitten",
+    "es": "Trineo de renos",
+    "fr": "Traîneau à rennes",
+    "ja": "トナカイとソリ",
+    "ko": "순록 썰매",
+    "ru": "Оленья упряжка",
+    "vi": "Xe trượt tuần lộc",
+    "zh-Hans": "驯鹿雪橇",
+    "zh-Hant": "馴鹿雪橇"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal",
+    "object"
+  ]
+}
