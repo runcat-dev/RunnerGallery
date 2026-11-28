@@ -1,0 +1,19 @@
+{
+  "author": "Takuto Nakamura (Kyome22)",
+  "displayName": {
+    "en": "Sushi",
+    "de": "Sushi",
+    "es": "Sushi",
+    "fr": "Sushi",
+    "ja": "お寿司",
+    "ko": "초밥",
+    "ru": "Суши",
+    "vi": "Sushi",
+    "zh-Hans": "寿司",
+    "zh-Hant": "壽司"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
