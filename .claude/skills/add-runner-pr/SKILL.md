@@ -25,7 +25,9 @@ Do not tick the PR checkboxes mechanically. Run the checks first, then tick.
 # Frame layout — expect only <name>-frame-<N>.png, no .DS_Store or ._*
 ls -A runners/<name>/frames
 
-# Run the same checks as CI
+# Run the same checks as CI.
+# The validator only sees git-tracked files, so register the new runner as intent-to-add first.
+git add -N runners/<name>
 python3 .github/scripts/validate_runners.py --all
 
 # preview.png dimensions — height must be 36, width must be 10–100
@@ -45,6 +47,7 @@ Follow the existing convention exactly. Confirm with `git log --oneline` if unsu
 
 - Branch name: `add-<name>`
 - Commit message: `Add the <name> runner` (English, no trailing period)
+- Attribution trailer: end the commit message with the `Co-Authored-By:` line that the current session's attribution guidance specifies, so it names the model actually doing the work. Never copy a model name from an older commit or from this document. If the session gives no attribution guidance, omit the trailer.
 
 ```bash
 git checkout -b add-<name>
@@ -52,7 +55,7 @@ git add runners/manifest.json runners/<name>/
 git commit -m "$(cat <<'EOF'
 Add the <name> runner
 
-Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>
+<Co-Authored-By trailer from the current session's attribution guidance>
 EOF
 )"
 git push -u origin add-<name>
