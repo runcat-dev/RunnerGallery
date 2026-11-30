@@ -109,6 +109,9 @@ Add your runner name to `runners/manifest.json`. Keep the list sorted alphabetic
 }
 ```
 
+Do not add a release date.
+It is set automatically when your Pull Request is merged, and RunCat Neo uses it to announce new runners.
+
 ### 4. Check your runner locally
 
 Every Pull Request is automatically checked: `frames/` must contain nothing but your frames, and every image must be a genuine, fully decodable PNG.
@@ -156,14 +159,34 @@ When `main` is deployed to GitHub Pages, `.github/scripts/build_site.py` builds 
 - `metadata.json` is the runner's `metadata.json`, byte for byte, so an app importing the zip can read the localized `displayName` and the `type`.
 - The frames play in ascending numeric order of `<N>`.
 
+## Release Dates
+
+The `runners/manifest.json` in this repository lists only runner names.
+When `main` is deployed to GitHub Pages, `.github/scripts/build_site.py` publishes a manifest that also holds each runner's `releasedDate`:
+
+```json
+{
+  "runners": [
+    { "id": "beagle", "releasedDate": "2026-06-11T15:52:19Z" }
+  ]
+}
+```
+
+- `releasedDate` is when the runner's `metadata.json` landed on `main`, taken from the git history. For a Pull Request, that is when it was merged.
+- RunCat Neo announces runners released since its last check, so merging a runner also announces it. To announce several runners together, merge their Pull Requests close together. RunCat Neo shows at most the five newest runners at a time, and the rest are not announced later.
+- When renaming a runner, move its `preview.png` without changing its contents, in the same Pull Request. The runner then keeps its release date. If the image also changes, it counts as a new runner and is announced again.
+
 ## Previewing the Site Locally
 
 The gallery page loads `runners/manifest.json` with `fetch()`, which does not work over `file://`.
 Build the site and serve it from the `_site` directory instead:
 
 ```sh
-python3 .github/scripts/build_site.py
+python3 .github/scripts/build_site.py --preview
 python3 -m http.server 8000 -d _site
 ```
+
+`--preview` lets you build runners you have not committed yet by using the current time as their release date.
+If your runner is not tracked by Git yet, run `git add -N runners/<runner-name>` first; otherwise its zip will not contain any frames.
 
 Then open <http://localhost:8000/> in your browser.

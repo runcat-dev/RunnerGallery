@@ -119,7 +119,7 @@ async function loadGallery() {
   let runnerNames;
   try {
     const manifest = await fetchJson("./runners/manifest.json");
-    runnerNames = manifest.runners;
+    runnerNames = manifest.runners.map((runner) => runner.id);
   } catch {
     state.statusKey = "loadFailed";
     renderStatus();
