@@ -95,6 +95,14 @@ An animated PNG (APNG) used for the gallery preview:
 - Format: APNG, not interlaced (a static PNG will not animate in the gallery)
 - Height: 36px
 - Width: at most 100px
+- Frame duration: the same for every frame
+
+RunCat Neo's APNG playback requires evenly timed frames.
+To hold a pose longer, repeat the same frame instead of giving it a longer duration.
+Some tools merge repeated frames into one longer frame when exporting, so check the exported file as well.
+
+On macOS, we recommend creating `preview.png` with [Animated Image Maker](https://apps.apple.com/app/id1507246566), a free app by the maintainer of this repository.
+It uses one duration for all frames and keeps repeated frames, so the exported APNG is always evenly timed.
 
 ### 3. Update the manifest
 

@@ -22,6 +22,7 @@ import subprocess
 import sys
 import warnings
 from dataclasses import dataclass, field
+from fractions import Fraction
 from pathlib import Path
 
 from PIL import Image
@@ -198,6 +199,19 @@ def walk_png_chunks(data: bytes) -> list[tuple[str, int, bytes]]:
     return chunks
 
 
+def apng_frame_delays(chunks: list[tuple[str, int, bytes]]) -> list[Fraction]:
+    delays = []
+    for chunk_type, _, payload in chunks:
+        if chunk_type != "fcTL":
+            continue
+        if len(payload) != 26:
+            raise PngError("an `fcTL` chunk is not 26 bytes long")
+        numerator, denominator = struct.unpack_from(">HH", payload, 20)
+        # The APNG specification treats a denominator of 0 as 100.
+        delays.append(Fraction(numerator, denominator or 100))
+    return delays
+
+
 def check_png(
     data: bytes,
     *,
@@ -262,6 +276,22 @@ def check_png(
             )
         elif "IDAT" in types and types.index("acTL") > types.index("IDAT"):
             report.error(runner, path, f"{label} has its `acTL` chunk after `IDAT`, which is not a valid APNG.")
+
+        try:
+            delays = apng_frame_delays(chunks)
+        except PngError as error:
+            report.error(runner, path, f"{label} is not a well-formed APNG: {error}.")
+            return None
+        if len(set(delays)) > 1:
+            listed = ", ".join(f"{float(delay * 1000):g}" for delay in delays)
+            report.error(
+                runner,
+                path,
+                f"{label} shows its frames for different lengths of time ({listed} ms). Every frame must "
+                "have the same duration. To hold a pose longer, repeat the frame instead. Some tools merge "
+                "repeated frames into one longer frame when exporting; Animated Image Maker "
+                "(https://apps.apple.com/app/id1507246566) does not.",
+            )
 
     # Force every pixel of every frame through zlib and libpng. A file that
     # merely has valid chunk framing still has to survive this to be an image.
@@ -635,7 +665,10 @@ def describe_expected(name: str, filename: str) -> str:
             + "."
         )
     if filename == "preview.png":
-        return "Every runner needs an animated PNG preview, 36px tall and at most 100px wide."
+        return (
+            "Every runner needs an animated PNG preview, 36px tall and at most 100px wide, "
+            "whose frames all have the same duration."
+        )
     return f"It holds the animation frames as `frames/{name}-frame-N.png`."
 
 
@@ -800,7 +833,7 @@ def emit_step_summary(report: Report, out) -> None:
             "CRCs, ending at `IEND` with no trailing bytes. There is nowhere in these files for an "
             "executable payload to hide.\n"
             "- Every frame is exactly 36px tall, 10–100px wide, and all frames of a runner share one size.\n"
-            "- `metadata.json`, `preview.png` (an APNG), and `manifest.json` match each runner directory.\n"
+            "- `metadata.json`, `preview.png` (an APNG whose frames all have the same duration), and `manifest.json` match each runner directory.\n"
         )
         out.write("\n</details>\n")
         return
