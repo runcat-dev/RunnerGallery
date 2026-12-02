@@ -1,0 +1,19 @@
+{
+  "author": "Takuto Nakamura (Kyome22)",
+  "displayName": {
+    "en": "Golden Cat",
+    "de": "Goldene Katze",
+    "es": "Gato dorado",
+    "fr": "Chat doré",
+    "ja": "黄金の猫",
+    "ko": "황금 고양이",
+    "ru": "Золотой кот",
+    "vi": "Mèo hoàng kim",
+    "zh-Hans": "黄金猫",
+    "zh-Hant": "黃金貓"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
