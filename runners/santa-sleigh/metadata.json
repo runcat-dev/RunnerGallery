@@ -1,0 +1,20 @@
+{
+  "author": "Liam Kim",
+  "displayName": {
+    "en": "Santa's Sleigh",
+    "de": "Schlitten des Weihnachtsmanns",
+    "es": "Trineo de Papá Noel",
+    "fr": "Traîneau du Père Noël",
+    "ja": "サンタのソリ",
+    "ko": "산타 썰매",
+    "ru": "Сани Санта-Клауса",
+    "vi": "Xe trượt tuyết của ông già Noel",
+    "zh-Hans": "圣诞老人的雪橇",
+    "zh-Hant": "聖誕老人的雪橇"
+  },
+  "type": "color",
+  "tags": [
+    "animal",
+    "object"
+  ]
+}
