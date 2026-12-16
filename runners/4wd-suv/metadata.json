@@ -1,0 +1,19 @@
+{
+  "author": "taranchuLa",
+  "displayName": {
+    "en": "4WD SUV",
+    "de": "Allrad-SUV",
+    "es": "SUV 4x4",
+    "fr": "SUV 4x4",
+    "ja": "4WD",
+    "ko": "사륜구동 SUV",
+    "ru": "Полноприводный внедорожник",
+    "vi": "Xe SUV 4WD",
+    "zh-Hans": "四驱越野车",
+    "zh-Hant": "四驅越野車"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object"
+  ]
+}
