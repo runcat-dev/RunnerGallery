@@ -1,0 +1,19 @@
+{
+  "author": "Seheon Yu (seheon99)",
+  "displayName": {
+    "en": "Heartbeat",
+    "de": "Herzschlag",
+    "es": "Latido",
+    "fr": "Battement de cœur",
+    "ja": "心臓の鼓動",
+    "ko": "심장 박동",
+    "ru": "Сердцебиение",
+    "vi": "Nhịp tim",
+    "zh-Hans": "心跳",
+    "zh-Hant": "心跳"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object"
+  ]
+}
