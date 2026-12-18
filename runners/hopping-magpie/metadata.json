@@ -1,0 +1,19 @@
+{
+  "author": "mercial6",
+  "displayName": {
+    "en": "Hopping Magpie",
+    "de": "Hüpfende Elster",
+    "es": "Urraca saltarina",
+    "fr": "Pie bondissante",
+    "ja": "跳ねるカササギ",
+    "ko": "폴짝이는 까치",
+    "ru": "Прыгающая сорока",
+    "vi": "Chim ác là nhảy nhót",
+    "zh-Hans": "跳跃的喜鹊",
+    "zh-Hant": "跳躍的喜鵲"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
