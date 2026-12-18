@@ -1,0 +1,20 @@
+{
+  "author": "yangjiandong.953",
+  "displayName": {
+    "en": "Tunnel Train",
+    "de": "Tunnelzug",
+    "es": "Tren del túnel",
+    "fr": "Train du tunnel",
+    "ja": "トンネル列車",
+    "ko": "터널 열차",
+    "ru": "Поезд в тоннеле",
+    "vi": "Tàu qua hầm",
+    "zh-Hans": "小火车钻山洞",
+    "zh-Hant": "小火車鑽山洞"
+  },
+  "type": "color",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
