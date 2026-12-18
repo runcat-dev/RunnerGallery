@@ -1,0 +1,19 @@
+{
+  "author": "Hyuntae Jeong (Hyuntae-Jeong)",
+  "displayName": {
+    "en": "Christmas Tree",
+    "de": "Weihnachtsbaum",
+    "es": "Árbol de Navidad",
+    "fr": "Sapin de Noël",
+    "ja": "クリスマスツリー",
+    "ko": "크리스마스트리",
+    "ru": "Рождественская ёлка",
+    "vi": "Cây thông Noel",
+    "zh-Hans": "圣诞树",
+    "zh-Hant": "聖誕樹"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
