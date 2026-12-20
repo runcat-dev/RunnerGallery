@@ -1,0 +1,20 @@
+{
+  "author": "davidy1402 (with OpenAI Codex)",
+  "displayName": {
+    "en": "Electric Crossover",
+    "de": "Elektro-Crossover",
+    "es": "Crossover eléctrico",
+    "fr": "Crossover électrique",
+    "ja": "電動クロスオーバー",
+    "ko": "전기 크로스오버",
+    "ru": "Электрический кроссовер",
+    "vi": "Xe crossover điện",
+    "zh-Hans": "电动跨界车",
+    "zh-Hant": "電動跨界車"
+  },
+  "type": "color",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
