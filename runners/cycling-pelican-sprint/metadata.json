@@ -1,0 +1,20 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Cycling Pelican Sprint",
+    "de": "Radpelikan · Sprint",
+    "es": "Pelícano ciclista · Esprint",
+    "fr": "Pélican cycliste · Sprint",
+    "ja": "自転車ペリカン · スプリント",
+    "ko": "자전거 펠리컨 · 스프린트",
+    "ru": "Пеликан на велосипеде · Спринт",
+    "vi": "Bồ nông đạp xe · Nước rút",
+    "zh-Hans": "骑车鹈鹕·冲刺",
+    "zh-Hant": "騎車鵜鶘·衝刺"
+  },
+  "type": "color",
+  "tags": [
+    "animal",
+    "fitness"
+  ]
+}
