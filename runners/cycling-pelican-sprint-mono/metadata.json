@@ -1,0 +1,20 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Cycling Pelican Sprint Mono",
+    "de": "Radpelikan · Sprint · Einfarbig",
+    "es": "Pelícano ciclista · Esprint · Monocromo",
+    "fr": "Pélican cycliste · Sprint · Monochrome",
+    "ja": "自転車ペリカン · スプリント · 単色",
+    "ko": "자전거 펠리컨 · 스프린트 · 단색",
+    "ru": "Пеликан на велосипеде · Спринт · Монохром",
+    "vi": "Bồ nông đạp xe · Nước rút · Đơn sắc",
+    "zh-Hans": "骑车鹈鹕·冲刺·单色",
+    "zh-Hant": "騎車鵜鶘·衝刺·單色"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal",
+    "fitness"
+  ]
+}
