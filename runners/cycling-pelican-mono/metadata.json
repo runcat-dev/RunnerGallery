@@ -1,0 +1,20 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Cycling Pelican Mono",
+    "de": "Radpelikan · Einfarbig",
+    "es": "Pelícano ciclista · Monocromo",
+    "fr": "Pélican cycliste · Monochrome",
+    "ja": "自転車ペリカン · 単色",
+    "ko": "자전거 펠리컨 · 단색",
+    "ru": "Пеликан на велосипеде · Монохром",
+    "vi": "Bồ nông đạp xe · Đơn sắc",
+    "zh-Hans": "骑车鹈鹕·单色",
+    "zh-Hant": "騎車鵜鶘·單色"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal",
+    "fitness"
+  ]
+}
