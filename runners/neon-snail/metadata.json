@@ -1,0 +1,19 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Neon Snail",
+    "de": "Neonschnecke",
+    "es": "Caracol de neón",
+    "fr": "Escargot néon",
+    "ja": "ネオンカタツムリ",
+    "ko": "네온 달팽이",
+    "ru": "Неоновая улитка",
+    "vi": "Ốc sên neon",
+    "zh-Hans": "霓虹蜗牛",
+    "zh-Hant": "霓虹蝸牛"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
