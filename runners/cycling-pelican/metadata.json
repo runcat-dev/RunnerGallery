@@ -1,0 +1,20 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Cycling Pelican",
+    "de": "Radpelikan",
+    "es": "Pelícano ciclista",
+    "fr": "Pélican cycliste",
+    "ja": "自転車ペリカン",
+    "ko": "자전거 펠리컨",
+    "ru": "Пеликан на велосипеде",
+    "vi": "Bồ nông đạp xe",
+    "zh-Hans": "骑车鹈鹕",
+    "zh-Hant": "騎車鵜鶘"
+  },
+  "type": "color",
+  "tags": [
+    "animal",
+    "fitness"
+  ]
+}
