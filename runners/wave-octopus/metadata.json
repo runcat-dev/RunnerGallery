@@ -1,0 +1,19 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Wave Octopus",
+    "de": "Wellenkrake",
+    "es": "Pulpo bailarín",
+    "fr": "Poulpe dansant",
+    "ja": "ウェーブタコ",
+    "ko": "춤추는 문어",
+    "ru": "Танцующий осьминог",
+    "vi": "Bạch tuộc nhảy múa",
+    "zh-Hans": "蓝紫八爪鱼",
+    "zh-Hant": "藍紫八爪魚"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
