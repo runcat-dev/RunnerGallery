@@ -1,0 +1,19 @@
+{
+  "author": "Takuto Nakamura (Kyome22)",
+  "displayName": {
+    "en": "Parrot",
+    "de": "Papagei",
+    "es": "Loro",
+    "fr": "Perroquet",
+    "ja": "オウム",
+    "ko": "앵무새",
+    "ru": "Попугай",
+    "vi": "Vẹt",
+    "zh-Hans": "鹦鹉",
+    "zh-Hant": "鸚鵡"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
