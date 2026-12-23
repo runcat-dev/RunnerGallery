@@ -3,6 +3,22 @@
 Thank you for your interest in sharing your custom runner!
 This repository distributes custom runner resources for [RunCat Neo](https://runcat-dev.github.io/RunCatNeo/), browsable at <https://runcat-dev.github.io/RunnerGallery/>.
 
+## A Curated Collection
+
+Runner Gallery is a curated collection, and we want every runner in it to bring something different.
+Please browse the [gallery](https://runcat-dev.github.io/RunnerGallery/) and the [open Pull Requests](https://github.com/runcat-dev/RunnerGallery/pulls) before you start drawing.
+
+- A runner that is nearly identical to an existing one, such as a recolor or a minor variation, will not be accepted.
+- If several similar runners are submitted, we accept at most one of them, even if they are all by the same author.
+
+There are two reasons for this:
+
+- **Variety**: accepting near-duplicates would open the door to long rows of runners that differ only in color.
+- **Repository size**: the gallery is managed in a Git repository rather than a database, and every runner adds many frame images to it. We do not have room for large numbers of similar runners.
+
+Some runners revived from classic RunCat, such as Golden Cat and Flash Cat, do resemble other runners.
+They are an exception, made for people who had purchased them in the classic app, and not a precedent for new submissions.
+
 ## How to Add a Runner
 
 ### 1. Choose a runner name
