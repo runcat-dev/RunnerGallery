@@ -1,0 +1,19 @@
+{
+  "author": "Simone Sun (simonexsun)",
+  "displayName": {
+    "en": "Baby Dragon",
+    "de": "Drachenbaby",
+    "es": "Dragón bebé",
+    "fr": "Bébé dragon",
+    "ja": "ベビードラゴン",
+    "ko": "아기 드래곤",
+    "ru": "Дракончик",
+    "vi": "Rồng con",
+    "zh-Hans": "小龙宝宝",
+    "zh-Hant": "小龍寶寶"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
