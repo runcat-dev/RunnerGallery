@@ -11,6 +11,10 @@ A gallery of custom runners for [RunCat Neo](https://runcat-dev.github.io/RunCat
 
 Browse and download runners at <https://runcat-dev.github.io/RunnerGallery/>.
 
+### [Bearded Dragon](runners/bearded-dragon/)
+
+![An orange and blue pixel art bearded dragon running with pale blue trails behind its legs](docs/images/bearded-dragon.gif)
+
 ## Contributing
 
 Want to add your own runner? See [CONTRIBUTING.md](CONTRIBUTING.md) for the requirements and steps.
