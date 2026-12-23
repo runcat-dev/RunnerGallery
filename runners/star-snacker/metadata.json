@@ -1,5 +1,5 @@
 {
-  "author": "davidy1402 (with OpenAI Codex)",
+  "author": "davidy1402",
   "displayName": {
     "en": "Star Snacker",
     "de": "Sternennascher",
@@ -13,7 +13,5 @@
     "zh-Hant": "貪吃小黑洞"
   },
   "type": "color",
-  "tags": [
-    "animal"
-  ]
+  "tags": []
 }
