@@ -1,0 +1,19 @@
+{
+  "author": "Simone Sun (simonexsun)",
+  "displayName": {
+    "en": "Fat Dragon",
+    "de": "Dicker Drache",
+    "es": "Dragón gordo",
+    "fr": "Dragon dodu",
+    "ja": "ぽっちゃりドラゴン",
+    "ko": "통통한 드래곤",
+    "ru": "Толстый дракон",
+    "vi": "Rồng béo",
+    "zh-Hans": "胖龙",
+    "zh-Hant": "胖龍"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
