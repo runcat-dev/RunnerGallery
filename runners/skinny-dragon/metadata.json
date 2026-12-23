@@ -1,0 +1,19 @@
+{
+  "author": "Simone Sun (simonexsun)",
+  "displayName": {
+    "en": "Skinny Dragon",
+    "de": "Schlanker Drache",
+    "es": "Dragón flaco",
+    "fr": "Dragon mince",
+    "ja": "ほっそりドラゴン",
+    "ko": "날씬한 드래곤",
+    "ru": "Худой дракон",
+    "vi": "Rồng gầy",
+    "zh-Hans": "瘦龙",
+    "zh-Hant": "瘦龍"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
