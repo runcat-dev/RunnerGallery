@@ -1,0 +1,20 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Bicycle",
+    "de": "Fahrrad",
+    "es": "Bicicleta",
+    "fr": "Vélo",
+    "ja": "自転車",
+    "ko": "자전거",
+    "ru": "Велосипед",
+    "vi": "Xe đạp",
+    "zh-Hans": "自行车",
+    "zh-Hant": "腳踏車"
+  },
+  "type": "color",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
