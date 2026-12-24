@@ -1,0 +1,19 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Light Bulb",
+    "de": "Glühbirne",
+    "es": "Bombilla",
+    "fr": "Ampoule",
+    "ja": "電球",
+    "ko": "전구",
+    "ru": "Лампочка",
+    "vi": "Bóng đèn",
+    "zh-Hans": "灯泡",
+    "zh-Hant": "燈泡"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
