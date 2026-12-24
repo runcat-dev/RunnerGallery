@@ -1,0 +1,19 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Soccer Ball",
+    "de": "Fußball",
+    "es": "Balón de fútbol",
+    "fr": "Ballon de football",
+    "ja": "サッカーボール",
+    "ko": "축구공",
+    "ru": "Футбольный мяч",
+    "vi": "Quả bóng đá",
+    "zh-Hans": "足球",
+    "zh-Hant": "足球"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
