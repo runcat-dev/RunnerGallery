@@ -13,5 +13,7 @@
     "zh-Hant": "螢光棒舞"
   },
   "type": "color",
-  "tags": []
+  "tags": [
+    "human"
+  ]
 }

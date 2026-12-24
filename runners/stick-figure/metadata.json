@@ -13,5 +13,7 @@
     "zh-Hant": "火柴人"
   },
   "type": "monochrome",
-  "tags": []
+  "tags": [
+    "human"
+  ]
 }

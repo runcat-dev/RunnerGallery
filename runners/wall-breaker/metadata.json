@@ -13,5 +13,7 @@
     "zh-Hant": "破牆者"
   },
   "type": "color",
-  "tags": []
+  "tags": [
+    "human"
+  ]
 }
