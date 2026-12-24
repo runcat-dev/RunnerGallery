@@ -1,0 +1,19 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Pinwheel",
+    "de": "Windrad",
+    "es": "Molinillo",
+    "fr": "Moulin à vent",
+    "ja": "かざぐるま",
+    "ko": "바람개비",
+    "ru": "Вертушка",
+    "vi": "Chong chóng",
+    "zh-Hans": "风车",
+    "zh-Hant": "風車"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
