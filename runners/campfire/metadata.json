@@ -1,0 +1,19 @@
+{
+  "author": "Zac (promaxj)",
+  "displayName": {
+    "en": "Campfire",
+    "de": "Lagerfeuer",
+    "es": "Fogata",
+    "fr": "Feu de camp",
+    "ja": "焚き火",
+    "ko": "모닥불",
+    "ru": "Костёр",
+    "vi": "Lửa trại",
+    "zh-Hans": "营火",
+    "zh-Hant": "營火"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
