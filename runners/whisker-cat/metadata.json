@@ -1,0 +1,19 @@
+{
+  "author": "Ahmed Abdullah (ahmedabdullah-o)",
+  "displayName": {
+    "en": "Whisker Cat",
+    "de": "Schnurrhaarkatze",
+    "es": "Gato bigotudo",
+    "fr": "Chat à moustaches",
+    "ja": "ヒゲネコ",
+    "ko": "수염 고양이",
+    "ru": "Усатый кот",
+    "vi": "Mèo ria",
+    "zh-Hans": "胡须猫",
+    "zh-Hant": "鬍鬚貓"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
