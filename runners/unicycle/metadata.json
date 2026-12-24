@@ -1,0 +1,20 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Unicycle",
+    "de": "Einrad",
+    "es": "Monociclo",
+    "fr": "Monocycle",
+    "ja": "一輪車",
+    "ko": "외발자전거",
+    "ru": "Моноцикл",
+    "vi": "Xe đạp một bánh",
+    "zh-Hans": "独轮车",
+    "zh-Hant": "獨輪車"
+  },
+  "type": "color",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
