@@ -1,0 +1,19 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Taegeuk",
+    "de": "Taegeuk",
+    "es": "Taegeuk",
+    "fr": "Taegeuk",
+    "ja": "太極",
+    "ko": "태극 문양",
+    "ru": "Тхэгык",
+    "vi": "Thái cực",
+    "zh-Hans": "太极",
+    "zh-Hant": "太極"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
