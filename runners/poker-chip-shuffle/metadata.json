@@ -1,0 +1,19 @@
+{
+  "author": "MisterK (MisterKarott)",
+  "displayName": {
+    "en": "Poker Chip Shuffle",
+    "de": "Pokerchips mischen",
+    "es": "Mezcla de fichas de póker",
+    "fr": "Mélange de jetons de poker",
+    "ja": "ポーカーチップシャッフル",
+    "ko": "포커 칩 셔플",
+    "ru": "Перемешивание покерных фишек",
+    "vi": "Xáo chip poker",
+    "zh-Hans": "扑克筹码交错",
+    "zh-Hant": "撲克籌碼交錯"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object"
+  ]
+}
