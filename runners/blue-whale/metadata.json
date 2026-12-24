@@ -1,0 +1,19 @@
+{
+  "author": "GoDong (leeyun0225)",
+  "displayName": {
+    "en": "Blue Whale",
+    "de": "Blauwal",
+    "es": "Ballena azul",
+    "fr": "Baleine bleue",
+    "ja": "シロナガスクジラ",
+    "ko": "대왕고래",
+    "ru": "Синий кит",
+    "vi": "Cá voi xanh",
+    "zh-Hans": "蓝鲸",
+    "zh-Hant": "藍鯨"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
