@@ -13,5 +13,7 @@
     "zh-Hant": "眨眼睛"
   },
   "type": "color",
-  "tags": []
+  "tags": [
+    "human"
+  ]
 }

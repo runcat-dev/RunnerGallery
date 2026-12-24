@@ -91,16 +91,19 @@ If you are not fluent in some of them, a machine translation is fine.
 
 | tag | meaning |
 |---|---|
-| `animal` | Any living creature, including fictional ones (excludes human-shaped characters) |
+| `animal` | Real animals, including extinct ones and anthropomorphized ones |
 | `dog` | Dogs. Requires `animal` as well |
-| `object` | Inanimate objects, tools, geometric shapes |
+| `human` | People, human-shaped figures, and human body parts |
+| `fantasy` | Beings that do not exist in reality: ghosts, aliens, monsters, and objects or celestial bodies with a face or limbs |
+| `object` | Inanimate objects without a face or limbs, tools, geometric shapes |
 | `mechanism` | Moving mechanical devices. Requires `object` as well |
 | `fitness` | Exercise or workout-themed runners |
 
 Guidelines:
 
 - A runner PR may only use tags from the table above. If nothing fits, use an empty array `[]`.
-- Human-shaped characters do not receive `animal`.
+- Choose one of `animal`, `human`, `fantasy`, or `object` based on the main subject. Combine them only when the runner has two equally prominent subjects, such as a reindeer pulling a sleigh.
+- Real objects shaped like an animal, such as a rubber duck, receive `object`.
 - Prefer fewer tags when unsure. Extra tags can always be added later.
 - A new tag must be proposed in its own PR, separate from any runner PR. That PR updates this table, `KNOWN_TAGS` in both `.github/scripts/validate_runners.py` and `script.js`, and the tag's label for every language in `i18n.js`.
 

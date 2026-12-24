@@ -1,4 +1,4 @@
-const KNOWN_TAGS = ["animal", "dog", "object", "mechanism", "fitness"];
+const KNOWN_TAGS = ["animal", "dog", "human", "fantasy", "object", "mechanism", "fitness"];
 const TABS = ["monochrome", "color"];
 const DEFAULT_TAB = "monochrome";
 
