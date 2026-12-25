@@ -19,6 +19,36 @@ There are two reasons for this:
 Some runners revived from classic RunCat, such as Golden Cat and Flash Cat, do resemble other runners.
 They are an exception, made for people who had purchased them in the classic app, and not a precedent for new submissions.
 
+### How Runners Are Selected
+
+Meeting the requirements in this document is necessary, but it does not guarantee acceptance.
+The maintainer makes the final decision on every runner, and personal taste is part of that decision.
+
+A runner is more likely to be accepted if it has:
+
+- **The feel of RunCat**: a playful, simplified drawing made of flat shapes. This matters most for color runners: a few flat colors suit RunCat better than gradients, realistic shading, or a 3D-rendered look. Both pixel art and smooth outlines are fine.
+- **Convincing motion**: a running character should really look like it is running, and a flying one like it is flying. However simplified the character is, its legs should take turns stepping forward, or its wings should flap smoothly, without breaking anywhere in the loop.
+- **A distinctive idea**: a simple motif without a twist, such as a bouncing ball, is usually declined.
+- **Visibility**: the motion should be easy to notice at menu bar size.
+
+A small story within the loop is not required, but it makes a strong impression.
+In [Alien Wave](runners/alien-wave/preview.png), a cannon shoots down the invaders one by one, and in [Star Snacker](runners/star-snacker/preview.png), a planet catches a star and enjoys eating it.
+
+The bar has risen as the gallery has grown and submissions have increased.
+Some existing runners were accepted when there were far fewer submissions, and might not be accepted today.
+An existing runner is therefore not a precedent for accepting a new one.
+
+### Ask First If You Are Unsure
+
+Please open a [Runner Request](https://github.com/runcat-dev/RunnerGallery/issues/new?template=runner-request.yml) before a Pull Request if:
+
+- You are not sure whether your runner would be accepted.
+- You have an idea but have not made the animation yet.
+
+A short description is enough, and a rough sketch helps.
+It is hard to turn down a runner that someone has already put work into, so the maintainer would much rather talk about the idea first.
+A positive reply is not a promise of acceptance, because the final decision depends on the finished animation.
+
 ## How to Add a Runner
 
 ### 1. Choose a runner name
