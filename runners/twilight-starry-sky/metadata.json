@@ -1,0 +1,17 @@
+{
+  "author": "maggieight",
+  "displayName": {
+    "en": "Starry Sky",
+    "de": "Sternenhimmel",
+    "es": "Cielo estrellado",
+    "fr": "Ciel étoilé",
+    "ja": "星空",
+    "ko": "별하늘",
+    "ru": "Звёздное небо",
+    "vi": "Bầu trời đầy sao",
+    "zh-Hans": "星空",
+    "zh-Hant": "星空"
+  },
+  "type": "color",
+  "tags": ["object"]
+}
