@@ -19,6 +19,21 @@ There are two reasons for this:
 Some runners revived from classic RunCat, such as Golden Cat and Flash Cat, do resemble other runners.
 They are an exception, made for people who had purchased them in the classic app, and not a precedent for new submissions.
 
+### How Runners Are Selected
+
+Meeting the requirements in this document is necessary, but it does not guarantee acceptance.
+The maintainer makes the final decision on every runner, and personal taste is part of that decision.
+
+A runner is more likely to be accepted if it has:
+
+- A distinctive idea. A simple motif without a twist, such as a bouncing ball, is usually declined.
+- Motion that is easy to notice at menu bar size.
+- Some charm or humor.
+
+The bar has risen as the gallery has grown and submissions have increased.
+Some existing runners were accepted when there were far fewer submissions, and might not be accepted today.
+An existing runner is therefore not a precedent for accepting a new one.
+
 ## How to Add a Runner
 
 ### 1. Choose a runner name
