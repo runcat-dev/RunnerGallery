@@ -1,0 +1,19 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Spinning Santa",
+    "de": "Drehender Weihnachtsmann",
+    "es": "Papá Noel giratorio",
+    "fr": "Père Noël tournant",
+    "ja": "くるくるサンタ",
+    "ko": "빙글빙글 산타",
+    "ru": "Крутящийся Санта",
+    "vi": "Ông già Noel xoay",
+    "zh-Hans": "旋转圣诞老人",
+    "zh-Hant": "旋轉聖誕老人"
+  },
+  "type": "color",
+  "tags": [
+    "human"
+  ]
+}
