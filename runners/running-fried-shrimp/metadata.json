@@ -1,0 +1,19 @@
+{
+  "author": "kuwabaky.com",
+  "displayName": {
+    "en": "Running Fried Shrimp",
+    "de": "Rennende Knuspergarnele",
+    "es": "Camarón frito a la carrera",
+    "fr": "Crevette panée au pas de course",
+    "ja": "走るエビフライ",
+    "ko": "달리는 새우튀김",
+    "ru": "Бегущая жареная креветка",
+    "vi": "Tôm chiên chạy bộ",
+    "zh-Hans": "奔跑的炸虾",
+    "zh-Hant": "奔跑的炸蝦"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
