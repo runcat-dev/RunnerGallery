@@ -1,0 +1,20 @@
+{
+  "author": "css0306",
+  "displayName": {
+    "en": "Dribbling",
+    "de": "Dribbling",
+    "es": "Bote",
+    "fr": "Dribble",
+    "ja": "ドリブル",
+    "ko": "드리블",
+    "ru": "Дриблинг",
+    "vi": "Dẫn bóng",
+    "zh-Hans": "运球",
+    "zh-Hant": "運球"
+  },
+  "type": "monochrome",
+  "tags": [
+    "human",
+    "fitness"
+  ]
+}
