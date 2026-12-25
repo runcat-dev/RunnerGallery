@@ -1,0 +1,19 @@
+{
+  "author": "genkiS24",
+  "displayName": {
+    "en": "Basketball",
+    "de": "Basketball",
+    "es": "Balón de baloncesto",
+    "fr": "Ballon de basket",
+    "ja": "バスケットボール",
+    "ko": "농구공",
+    "ru": "Баскетбольный мяч",
+    "vi": "Quả bóng rổ",
+    "zh-Hans": "篮球",
+    "zh-Hant": "籃球"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
