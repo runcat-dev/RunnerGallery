@@ -38,6 +38,17 @@ The bar has risen as the gallery has grown and submissions have increased.
 Some existing runners were accepted when there were far fewer submissions, and might not be accepted today.
 An existing runner is therefore not a precedent for accepting a new one.
 
+### Ask First If You Are Unsure
+
+Please open a [Runner Request](https://github.com/runcat-dev/RunnerGallery/issues/new?template=runner-request.yml) before a Pull Request if:
+
+- You are not sure whether your runner would be accepted.
+- You have an idea but have not made the animation yet.
+
+A short description is enough, and a rough sketch helps.
+It is hard to turn down a runner that someone has already put work into, so the maintainer would much rather talk about the idea first.
+A positive reply is not a promise of acceptance, because the final decision depends on the finished animation.
+
 ## How to Add a Runner
 
 ### 1. Choose a runner name
