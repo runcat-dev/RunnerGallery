@@ -1,0 +1,20 @@
+{
+  "author": "Lee Si Yeol (siyeol97)",
+  "displayName": {
+    "en": "Han River Commute",
+    "de": "Heimfahrt über den Han",
+    "es": "De vuelta a casa cruzando el río Han",
+    "fr": "Retour à la maison par le pont sur le Han",
+    "ja": "漢江を渡る帰り道",
+    "ko": "한강 퇴근길",
+    "ru": "Домой через Ханган",
+    "vi": "Đường về nhà qua sông Hàn",
+    "zh-Hans": "下班路上过汉江",
+    "zh-Hant": "下班路上過漢江"
+  },
+  "type": "color",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
