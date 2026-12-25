@@ -1,0 +1,19 @@
+{
+  "author": "genkiS24",
+  "displayName": {
+    "en": "Defensive Slide",
+    "de": "Defensiv-Slide",
+    "es": "Desplazamiento defensivo",
+    "fr": "Glissement défensif",
+    "ja": "ディフェンススライド",
+    "ko": "수비 슬라이드",
+    "ru": "Защитный слайд",
+    "vi": "Trượt phòng thủ",
+    "zh-Hans": "防守滑步",
+    "zh-Hant": "防守滑步"
+  },
+  "type": "color",
+  "tags": [
+    "human"
+  ]
+}
