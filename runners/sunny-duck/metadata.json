@@ -1,0 +1,19 @@
+{
+  "author": "GUILTYxC",
+  "displayName": {
+    "en": "Sunny Duck",
+    "de": "Sonnenente",
+    "es": "Pato soleado",
+    "fr": "Canard soleil",
+    "ja": "おひさまアヒル",
+    "ko": "햇살 오리",
+    "ru": "Солнечная утка",
+    "vi": "Vịt nắng",
+    "zh-Hans": "疾跑黄鸭",
+    "zh-Hant": "疾跑黃鴨"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
