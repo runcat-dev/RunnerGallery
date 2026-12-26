@@ -1,0 +1,19 @@
+{
+  "author": "amorozzz",
+  "displayName": {
+    "en": "Black Puma",
+    "de": "Schwarzer Puma",
+    "es": "Puma negro",
+    "fr": "Puma noir",
+    "ja": "黒いピューマ",
+    "ko": "검은 퓨마",
+    "ru": "Чёрная пума",
+    "vi": "Báo sư tử đen",
+    "zh-Hans": "黑色美洲狮",
+    "zh-Hant": "黑色美洲獅"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
