@@ -1,0 +1,19 @@
+{
+  "author": "Kiri",
+  "displayName": {
+    "en": "Whack-a-Mole",
+    "de": "Hau den Maulwurf",
+    "es": "Golpea al topo",
+    "fr": "Tape-taupe",
+    "ja": "もぐらたたき",
+    "ko": "두더지 잡기",
+    "ru": "Ударь крота",
+    "vi": "Đập chuột chũi",
+    "zh-Hans": "打地鼠",
+    "zh-Hant": "打地鼠"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
