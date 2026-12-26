@@ -1,0 +1,19 @@
+{
+  "author": "Andrew Chung (aschung01)",
+  "displayName": {
+    "en": "Book",
+    "de": "Buch",
+    "es": "Libro",
+    "fr": "Livre",
+    "ja": "本",
+    "ko": "책",
+    "ru": "Книга",
+    "vi": "Quyển sách",
+    "zh-Hans": "书",
+    "zh-Hant": "書"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object"
+  ]
+}
