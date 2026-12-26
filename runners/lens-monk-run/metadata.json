@@ -1,0 +1,20 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Lens Monk Run",
+    "de": "Lens Monk läuft",
+    "es": "Lens Monk corre",
+    "fr": "Lens Monk en course",
+    "ja": "走る鏡僧",
+    "ko": "달리는 鏡僧",
+    "ru": "Бегущий Lens Monk",
+    "vi": "Lens Monk chạy bộ",
+    "zh-Hans": "镜僧跑步",
+    "zh-Hant": "鏡僧跑步"
+  },
+  "type": "color",
+  "tags": [
+    "human",
+    "fitness"
+  ]
+}
