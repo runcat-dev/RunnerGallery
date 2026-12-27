@@ -1,0 +1,17 @@
+{
+  "author": "thuyein96",
+  "displayName": {
+    "en": "Pancake Chef",
+    "de": "Pfannkuchenkoch",
+    "es": "Chef de tortitas",
+    "fr": "Chef pancake",
+    "ja": "パンケーキシェフ",
+    "ko": "팬케이크 셰프",
+    "ru": "Повар с блинчиком",
+    "vi": "Đầu bếp bánh kếp",
+    "zh-Hans": "松饼厨师",
+    "zh-Hant": "鬆餅廚師"
+  },
+  "type": "monochrome",
+  "tags": ["human"]
+}
