@@ -1,0 +1,19 @@
+{
+  "author": "tail-s",
+  "displayName": {
+    "en": "Phoenix",
+    "de": "Phönix",
+    "es": "Fénix",
+    "fr": "Phénix",
+    "ja": "フェニックス",
+    "ko": "불사조",
+    "ru": "Феникс",
+    "vi": "Phượng hoàng",
+    "zh-Hans": "凤凰",
+    "zh-Hant": "鳳凰"
+  },
+  "type": "color",
+  "tags": [
+    "fantasy"
+  ]
+}
