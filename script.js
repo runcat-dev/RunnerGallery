@@ -187,10 +187,16 @@ function isVisible(runner) {
 }
 
 function render() {
+  const focusedButton = document.activeElement?.closest("#filters button");
   renderTabs();
   renderTagChips();
   renderGrid();
   writeStateToHash();
+  if (focusedButton) {
+    // Clear and zero-count tags can disappear when the filters are rebuilt.
+    const target = document.getElementById(focusedButton.id) ?? document.getElementById(`tab-${state.tab}`);
+    target.focus({ preventScroll: true });
+  }
 }
 
 function renderTabs() {
@@ -200,6 +206,7 @@ function renderTabs() {
     const count = state.runners.filter((runner) => runner.type === type).length;
     const button = document.createElement("button");
     button.type = "button";
+    button.id = `tab-${type}`;
     button.className = "tab" + (state.tab === type ? " active" : "");
     button.setAttribute("role", "tab");
     button.setAttribute("aria-selected", state.tab === type ? "true" : "false");
@@ -223,6 +230,7 @@ function renderTagChips() {
     if (count === 0 && !isActive) continue;
     const button = document.createElement("button");
     button.type = "button";
+    button.id = `tag-${tag}`;
     button.className = "chip" + (isActive ? " active" : "");
     button.setAttribute("aria-pressed", isActive ? "true" : "false");
     button.textContent = `${localized(`tag.${tag}`)} (${count})`;
@@ -236,6 +244,7 @@ function renderTagChips() {
   if (state.tags.size > 0) {
     const clearButton = document.createElement("button");
     clearButton.type = "button";
+    clearButton.id = "clear-tags";
     clearButton.className = "chip chip-clear";
     clearButton.textContent = localized("clear");
     clearButton.addEventListener("click", () => {
