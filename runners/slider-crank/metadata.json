@@ -1,0 +1,20 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Slider-Crank",
+    "de": "Schubkurbel",
+    "es": "Biela y manivela",
+    "fr": "Bielle-manivelle",
+    "ja": "スライダクランク",
+    "ko": "슬라이더 크랭크",
+    "ru": "Кривошипно-ползунный механизм",
+    "vi": "Cơ cấu tay quay con trượt",
+    "zh-Hans": "曲柄活塞",
+    "zh-Hant": "曲柄活塞"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
