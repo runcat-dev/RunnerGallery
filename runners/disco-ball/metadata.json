@@ -1,0 +1,19 @@
+{
+  "author": "tail-s",
+  "displayName": {
+    "en": "Disco Ball",
+    "de": "Discokugel",
+    "es": "Bola de discoteca",
+    "fr": "Boule à facettes",
+    "ja": "ミラーボール",
+    "ko": "미러볼",
+    "ru": "Диско-шар",
+    "vi": "Quả cầu disco",
+    "zh-Hans": "迪斯科球",
+    "zh-Hant": "迪斯可球"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
