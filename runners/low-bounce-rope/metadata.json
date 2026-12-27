@@ -1,0 +1,20 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Jump Rope",
+    "de": "Seilspringen",
+    "es": "Saltar a la cuerda",
+    "fr": "Corde à sauter",
+    "ja": "縄跳び",
+    "ko": "줄넘기",
+    "ru": "Прыжки со скакалкой",
+    "vi": "Nhảy dây",
+    "zh-Hans": "跳绳",
+    "zh-Hant": "跳繩"
+  },
+  "type": "monochrome",
+  "tags": [
+    "human",
+    "fitness"
+  ]
+}
