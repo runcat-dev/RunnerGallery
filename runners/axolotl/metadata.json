@@ -1,0 +1,17 @@
+{
+  "author": "Mario Mendoza (marioswc)",
+  "displayName": {
+    "en": "Axolotl",
+    "de": "Axolotl",
+    "es": "Ajolote",
+    "fr": "Axolotl",
+    "ja": "ウーパールーパー",
+    "ko": "아홀로틀",
+    "ru": "Аксолотль",
+    "vi": "Kỳ giông Mexico",
+    "zh-Hans": "美西螈",
+    "zh-Hant": "美西螈"
+  },
+  "type": "monochrome",
+  "tags": ["animal"]
+}
