@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Ninja Sprint",
+    "de": "Ninja im Sprint",
+    "es": "Carrera ninja",
+    "fr": "Sprint du ninja",
+    "ja": "疾走する忍者",
+    "ko": "질주하는 닌자",
+    "ru": "Бегущий ниндзя",
+    "vi": "Ninja chạy nước rút",
+    "zh-Hans": "忍者疾跑",
+    "zh-Hant": "忍者疾跑"
+  },
+  "type": "monochrome",
+  "tags": [
+    "human"
+  ]
+}
