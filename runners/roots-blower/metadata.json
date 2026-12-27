@@ -1,0 +1,20 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Roots Blower",
+    "de": "Roots-Gebläse",
+    "es": "Soplador Roots",
+    "fr": "Soufflante Roots",
+    "ja": "ルーツブロワ",
+    "ko": "루츠 블로어",
+    "ru": "Воздуходувка Рутса",
+    "vi": "Máy thổi khí Roots",
+    "zh-Hans": "罗茨鼓风机",
+    "zh-Hant": "羅茨鼓風機"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
