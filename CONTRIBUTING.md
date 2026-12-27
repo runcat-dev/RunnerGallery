@@ -30,6 +30,10 @@ A runner is more likely to be accepted if it has:
 - **Convincing motion**: a running character should really look like it is running, and a flying one like it is flying. However simplified the character is, its legs should take turns stepping forward, or its wings should flap smoothly, without breaking anywhere in the loop.
 - **A distinctive idea**: a simple motif without a twist, such as a bouncing ball, is usually declined.
 - **Visibility**: the motion should be easy to notice at menu bar size.
+- **Economy of frames**: the motion should come across in as few frames as possible. People are surprisingly good at filling in the gaps between frames, and the maintainer has always treated finding the bare minimum as a kind of sport.
+
+Conversely, the more frames a runner has, the more outstanding it needs to be.
+RunCat Neo keeps every frame in memory at all times, and this repository has to store every image, so a high frame count has to be worth its cost.
 
 A small story within the loop is not required, but it makes a strong impression.
 In [Alien Wave](runners/alien-wave/preview.png), a cannon shoots down the invaders one by one, and in [Star Snacker](runners/star-snacker/preview.png), a planet catches a star and enjoys eating it.
@@ -79,7 +83,7 @@ Frame requirements:
 
 - Format: PNG, not interlaced
 - File name: `<runner-name>-frame-<N>.png`, numbered consecutively from `0`
-- Count: between 2 and 30 frames
+- Count: between 2 and 30 frames (the more frames, the [higher the bar](#how-runners-are-selected))
 - Height: exactly 36px
 - Width: between 10px and 100px
 - All frames must have the same size
