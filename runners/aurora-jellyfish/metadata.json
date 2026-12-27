@@ -1,0 +1,19 @@
+{
+  "author": "tail-s",
+  "displayName": {
+    "en": "Aurora Jellyfish",
+    "de": "Aurora-Qualle",
+    "es": "Medusa aurora",
+    "fr": "Méduse aurore",
+    "ja": "オーロラクラゲ",
+    "ko": "오로라 해파리",
+    "ru": "Медуза Аврора",
+    "vi": "Sứa cực quang",
+    "zh-Hans": "极光水母",
+    "zh-Hant": "極光水母"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
