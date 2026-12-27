@@ -1,0 +1,20 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Geneva Drive",
+    "de": "Malteserkreuzgetriebe",
+    "es": "Mecanismo de Ginebra",
+    "fr": "Croix de Malte",
+    "ja": "ゼネバ機構",
+    "ko": "제네바 기구",
+    "ru": "Мальтийский механизм",
+    "vi": "Cơ cấu Geneva",
+    "zh-Hans": "日内瓦槽轮",
+    "zh-Hant": "日內瓦槽輪"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
