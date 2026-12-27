@@ -1,0 +1,19 @@
+{
+  "author": "tail-s",
+  "displayName": {
+    "en": "Prism Butterfly",
+    "de": "Prisma-Schmetterling",
+    "es": "Mariposa prisma",
+    "fr": "Papillon prisme",
+    "ja": "プリズムバタフライ",
+    "ko": "프리즘 나비",
+    "ru": "Призматическая бабочка",
+    "vi": "Bướm lăng kính",
+    "zh-Hans": "棱镜蝴蝶",
+    "zh-Hant": "稜鏡蝴蝶"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
