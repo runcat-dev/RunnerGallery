@@ -1,0 +1,19 @@
+{
+  "author": "hxrng (lhr0920)",
+  "displayName": {
+    "en": "Chain Fireworks",
+    "de": "Kettenfeuerwerk",
+    "es": "Fuegos artificiales en cadena",
+    "fr": "Feu d'artifice en chaîne",
+    "ja": "連発花火",
+    "ko": "연쇄 폭죽",
+    "ru": "Каскадный фейерверк",
+    "vi": "Pháo hoa liên hoàn",
+    "zh-Hans": "连环烟花",
+    "zh-Hant": "連環煙火"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
