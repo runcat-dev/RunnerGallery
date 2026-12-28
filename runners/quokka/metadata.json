@@ -1,0 +1,19 @@
+{
+  "author": "kimhrin",
+  "displayName": {
+    "en": "Quokka",
+    "de": "Quokka",
+    "es": "Quokka",
+    "fr": "Quokka",
+    "ja": "クアッカワラビー",
+    "ko": "쿼카",
+    "ru": "Квокка",
+    "vi": "Quokka",
+    "zh-Hans": "短尾矮袋鼠",
+    "zh-Hant": "短尾矮袋鼠"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
