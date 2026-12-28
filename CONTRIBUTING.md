@@ -28,7 +28,8 @@ Above all, a good runner is simple, recognizable at a glance, and has a touch of
 
 #### What Makes a Good Runner
 
-- **The feel of RunCat**: a playful, simplified drawing made of flat shapes. Both pixel art and smooth outlines are fine.
+- **The feel of RunCat**: a playful, simplified drawing made of flat shapes.
+- **Smooth outlines**: draw with anti-aliasing so that edges look smooth. The exception is a runner whose concept itself is pixel art, such as Alien Wave.
 - **A recognizable motif**: it should be clear what the runner is and what is happening, even at menu bar size.
 - **Convincing motion**: a running character should really look like it is running, and a flying one like it is flying. However simplified the character is, its legs should take turns stepping forward, or its wings should flap smoothly, without breaking anywhere in the loop.
 - **A distinctive idea**: a simple motif without a twist, such as a bouncing ball, is usually declined.
