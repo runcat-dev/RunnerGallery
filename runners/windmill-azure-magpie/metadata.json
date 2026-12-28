@@ -1,0 +1,19 @@
+{
+  "author": "mercial6",
+  "displayName": {
+    "en": "Windmill Azure-winged Magpie",
+    "de": "Blauelster beim Breakdance",
+    "es": "Rabilargo asiático bailando breakdance",
+    "fr": "Pie bleue faisant du breakdance",
+    "ja": "ウィンドミルをするオナガ",
+    "ko": "윈드밀 하는 물까치",
+    "ru": "Голубая сорока танцует брейк-данс",
+    "vi": "Chim giẻ cùi lam múa xoay lưng",
+    "zh-Hans": "跳风车舞的灰喜鹊",
+    "zh-Hant": "跳風車舞的灰喜鵲"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
