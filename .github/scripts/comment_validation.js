@@ -2,6 +2,7 @@ const COMMENT_MARKER = "<!-- runner-validation -->";
 const COMMENT_AUTHOR = "github-actions[bot]";
 const VALIDATION_JOB_NAME = "Validate runner assets";
 const VALIDATION_TITLE_RE = /^(Runner: |Runner validation$)/;
+const INTERNAL_ERROR_PREFIX = "Internal error while validating this runner:";
 const MAX_MESSAGE_LENGTH = 1000;
 const ZERO_WIDTH_SPACE = "\u200b";
 const GUIDE_URL = "https://github.com/runcat-dev/RunnerGallery/blob/main/CONTRIBUTING.md";
@@ -65,7 +66,8 @@ async function findProblems(github, repository, run) {
   if (!job) return [];
   const annotations = await github.paginate(github.rest.checks.listAnnotations, { ...repository, check_run_id: job.id });
   return annotations.filter(
-    ({ annotation_level: level, title }) => level === "failure" && VALIDATION_TITLE_RE.test(title ?? ""),
+    ({ annotation_level: level, title, message }) =>
+      level === "failure" && VALIDATION_TITLE_RE.test(title ?? "") && !message.startsWith(INTERNAL_ERROR_PREFIX),
   );
 }
 
