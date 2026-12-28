@@ -87,8 +87,19 @@ Frame requirements:
 - Height: exactly 36px
 - Width: between 10px and 100px
 - All frames must have the same size
+- No empty margin on the left or right (see [Cropping the margins](#cropping-the-margins))
+- Use as much of the 36px height as the motion allows
 - A transparent background is recommended
 - `frames/` must contain nothing but the frames — no Finder-generated files such as `.DS_Store` or `._*`
+
+##### Cropping the margins
+
+Menu bar space is precious, and RunCat Neo already adds its own padding around a runner.
+Crop the left and right margins completely, in both `frames/` and `preview.png`.
+
+Do not crop each frame to its own drawing, because the frames would end up with different widths and the runner would shake from side to side.
+Instead, overlay all the frames, find the area that covers the drawing in every one of them, and crop every frame to that same area.
+A single frame may still have empty space beside the drawing, as long as another frame uses that space.
 
 #### `metadata.json`
 
@@ -146,8 +157,7 @@ Guidelines:
 An animated PNG (APNG) used for the gallery preview:
 
 - Format: APNG, not interlaced (a static PNG will not animate in the gallery)
-- Height: 36px
-- Width: at most 100px
+- Size: the same as the frames, with the same margins cropped
 - Frame duration: the same for every frame
 
 RunCat Neo's APNG playback requires evenly timed frames.
@@ -175,7 +185,7 @@ It is set automatically when your Pull Request is merged, and RunCat Neo uses it
 
 ### 4. Check your runner locally
 
-Every Pull Request is automatically checked: `frames/` must contain nothing but your frames, and every image must be a genuine, fully decodable PNG.
+Every Pull Request is automatically checked: `frames/` must contain nothing but your frames, every image must be a genuine, fully decodable PNG, and the left and right margins must be cropped.
 You can run exactly the same checks yourself before pushing, so that you do not have to wait for CI:
 
 ```sh
