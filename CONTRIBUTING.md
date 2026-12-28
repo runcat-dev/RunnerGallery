@@ -188,8 +188,12 @@ Anything it reports tells you which file is at fault and what to change.
 ### 5. Open a Pull Request
 
 Add only one runner per Pull Request.
-If you want to add several runners, open a separate Pull Request for each one.
 A Pull Request that bundles multiple runners cannot be reviewed and will be closed.
+
+Each person may have only one runner Pull Request open at a time, including drafts.
+If you want to add several runners, wait until your current Pull Request is merged or closed before opening the next one.
+Going through one review from start to finish shows you what the maintainer looks for, and you can apply it to your next runner.
+Any additional runner Pull Requests opened in the meantime will be closed, but you are welcome to submit them again when their turn comes.
 
 1. Fork this repository and create a branch.
 2. Commit your runner files and the manifest change.
