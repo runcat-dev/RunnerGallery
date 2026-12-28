@@ -1,0 +1,19 @@
+{
+  "author": "Takuto Nakamura (Kyome22)",
+  "displayName": {
+    "en": "Big Cat",
+    "de": "Große Katze",
+    "es": "Gato grande",
+    "fr": "Grand chat",
+    "ja": "大きなネコ",
+    "ko": "큰 고양이",
+    "ru": "Большой кот",
+    "vi": "Mèo lớn",
+    "zh-Hans": "大猫",
+    "zh-Hant": "大貓"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
