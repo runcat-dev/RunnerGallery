@@ -25,5 +25,5 @@
 - [ ] `frames/` contains only the frames — no `.DS_Store` or `._*` files.
 - [ ] `metadata.json` contains the correct `author`, `displayName` (in all 10 languages), `type` (`monochrome` or `color`), and `tags`.
 - [ ] `tags` only uses existing tags, or is empty if none fits. New tags are proposed in a separate PR.
-- [ ] `preview.png` is an animated PNG (APNG), 36px tall, at most 100px wide, animates correctly, and every frame has the same duration.
+- [ ] `preview.png` is an animated PNG (APNG), is the same size as the frames, animates correctly, and every frame has the same duration.
 - [ ] `runners/manifest.json` includes the new runner name and stays sorted alphabetically.

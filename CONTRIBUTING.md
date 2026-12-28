@@ -157,9 +157,7 @@ Guidelines:
 An animated PNG (APNG) used for the gallery preview:
 
 - Format: APNG, not interlaced (a static PNG will not animate in the gallery)
-- Height: 36px
-- Width: at most 100px
-- No empty margin on the left or right, just like the frames
+- Size: the same as the frames, with the same margins cropped
 - Frame duration: the same for every frame
 
 RunCat Neo's APNG playback requires evenly timed frames.

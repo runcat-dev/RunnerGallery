@@ -30,8 +30,8 @@ ls -A runners/<name>/frames
 git add -N runners/<name>
 python3 .github/scripts/validate_runners.py --all
 
-# preview.png dimensions — height must be 36, width must be 10–100
-file runners/<name>/preview.png
+# preview.png dimensions — must be the same as the frames
+file runners/<name>/preview.png runners/<name>/frames/<name>-frame-0.png
 ```
 
 `Read` `metadata.json` and confirm `author`, `displayName`, `type` (`monochrome` or `color`), and `tags` are all present and correct.
