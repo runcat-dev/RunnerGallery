@@ -1,0 +1,20 @@
+{
+  "author": "h1ro-0409",
+  "displayName": {
+    "en": "Pumpjack",
+    "de": "Pferdekopfpumpe",
+    "es": "Bomba de balancín",
+    "fr": "Pompe à balancier",
+    "ja": "原油ポンプ",
+    "ko": "원유 펌프",
+    "ru": "Нефтяная качалка",
+    "vi": "Máy bơm dầu cần gật",
+    "zh-Hans": "抽油机",
+    "zh-Hant": "抽油機"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object",
+    "mechanism"
+  ]
+}
