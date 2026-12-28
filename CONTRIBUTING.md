@@ -24,25 +24,34 @@ They are an exception, made for people who had purchased them in the classic app
 Meeting the requirements in this document is necessary, but it does not guarantee acceptance.
 The maintainer makes the final decision on every runner, and personal taste is part of that decision.
 
-A runner is more likely to be accepted if it has:
+Above all, a good runner is simple, recognizable at a glance, and has a touch of humor.
 
-- **The feel of RunCat**: a playful, simplified drawing made of flat shapes. This matters most for color runners: a few flat colors suit RunCat better than gradients, realistic shading, or a 3D-rendered look. Both pixel art and smooth outlines are fine.
+#### What Makes a Good Runner
+
+- **The feel of RunCat**: a playful, simplified drawing made of flat shapes. Both pixel art and smooth outlines are fine.
+- **A recognizable motif**: it should be clear what the runner is and what is happening, even at menu bar size.
 - **Convincing motion**: a running character should really look like it is running, and a flying one like it is flying. However simplified the character is, its legs should take turns stepping forward, or its wings should flap smoothly, without breaking anywhere in the loop.
 - **A distinctive idea**: a simple motif without a twist, such as a bouncing ball, is usually declined.
-- **Visibility**: the motion should be easy to notice at menu bar size.
 - **Economy of frames**: the motion should come across in as few frames as possible. People are surprisingly good at filling in the gaps between frames, and the maintainer has always treated finding the bare minimum as a kind of sport.
 
-Conversely, the more frames a runner has, the more outstanding it needs to be.
-RunCat Neo keeps every frame in memory at all times, and this repository has to store every image, so a high frame count has to be worth its cost.
+#### Reference Runners
 
-Color runners also face a higher bar than monochrome ones, because monochrome runners blend into the menu bar.
-A color runner with many frames is accepted only when it is truly exceptional.
-It helps if a color runner still works when it is displayed in monochrome.
+These four runners show what to aim for in each kind of runner.
+They are here to study, not to copy.
 
-A small story within the loop is not required, but it makes a strong impression.
-In [Alien Wave](runners/alien-wave/preview.png), a cannon shoots down the invaders one by one, and in [Star Snacker](runners/star-snacker/preview.png), a planet catches a star and enjoys eating it.
+| Preview | Runner | Kind | What to learn from it |
+| --- | --- | --- | --- |
+| <img src="images/references/beagle.png" alt="Beagle animation" height="48"> | Beagle (9 frames) | Animal | It moves forward smoothly even with a small number of frames. |
+| <img src="images/references/book.png" alt="Book animation" height="48"> | Book (8 frames) | Object | You can tell what is happening even at a small size, and what the motif is no matter which frame you stop at. |
+| <img src="images/references/metal-guitarist.png" alt="Metal Guitarist animation" height="48"> | Metal Guitarist (12 frames) | Human | A plain stick figure is fine, but a figure whose occupation or personality comes across is even better. |
+| <img src="images/references/alien-wave.png" alt="Alien Wave animation" height="48"> | Alien Wave (30 frames) | Story | An exciting story makes you want to watch the loop again and again. |
 
-The bar has risen as the gallery has grown and submissions have increased.
+#### What Raises the Bar
+
+- **Many frames**: the more frames a runner has, the more outstanding it needs to be. RunCat Neo keeps every frame in memory at all times, and this repository has to store every image, so a high frame count has to be worth its cost.
+- **Color**: color runners face a higher bar than monochrome ones, because monochrome runners blend into the menu bar. A few flat colors suit RunCat better than gradients, realistic shading, or a 3D-rendered look, and it helps if the runner still works when it is displayed in monochrome. A color runner with many frames is accepted only when it is truly exceptional.
+
+The bar has also risen as the gallery has grown and submissions have increased.
 Some existing runners were accepted when there were far fewer submissions, and might not be accepted today.
 An existing runner is therefore not a precedent for accepting a new one.
 
