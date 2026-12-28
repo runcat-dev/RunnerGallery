@@ -1,0 +1,19 @@
+{
+  "author": "idhyt",
+  "displayName": {
+    "en": "Parrot Color",
+    "de": "Papagei Farbig",
+    "es": "Loro Color",
+    "fr": "Perroquet Couleur",
+    "ja": "カラーのオウム",
+    "ko": "컬러 앵무새",
+    "ru": "Попугай Цветной",
+    "vi": "Vẹt Màu",
+    "zh-Hans": "彩色鹦鹉",
+    "zh-Hant": "彩色鸚鵡"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
