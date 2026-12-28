@@ -1,0 +1,19 @@
+{
+  "author": "Ahmed Abdullah (ahmedabdullah-o)",
+  "displayName": {
+    "en": "Biscuit Factory",
+    "de": "Keksfabrik",
+    "es": "Fábrica de galletas",
+    "fr": "Biscuiterie",
+    "ja": "ビスケット工場",
+    "ko": "비스킷 공장",
+    "ru": "Фабрика печенья",
+    "vi": "Nhà máy bánh quy",
+    "zh-Hans": "饼干工厂",
+    "zh-Hant": "餅乾工廠"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
