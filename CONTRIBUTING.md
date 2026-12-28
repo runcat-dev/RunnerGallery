@@ -35,6 +35,10 @@ A runner is more likely to be accepted if it has:
 Conversely, the more frames a runner has, the more outstanding it needs to be.
 RunCat Neo keeps every frame in memory at all times, and this repository has to store every image, so a high frame count has to be worth its cost.
 
+Color runners also face a higher bar than monochrome ones, because monochrome runners blend into the menu bar.
+A color runner with many frames is accepted only when it is truly exceptional.
+It helps if a color runner still works when it is displayed in monochrome.
+
 A small story within the loop is not required, but it makes a strong impression.
 In [Alien Wave](runners/alien-wave/preview.png), a cannon shoots down the invaders one by one, and in [Star Snacker](runners/star-snacker/preview.png), a planet catches a star and enjoys eating it.
 
