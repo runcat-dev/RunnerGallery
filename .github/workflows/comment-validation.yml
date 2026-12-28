@@ -1,0 +1,38 @@
+name: Comment validation result
+
+# `workflow_run` always runs the version of this file and its script on `main`,
+# with a token that can write comments even for a pull request from a fork.
+# Never check out or run anything from the pull request here, and never download
+# its files. The only input taken from it is the text of the validator's error
+# annotations, which the script escapes before posting.
+on:
+  workflow_run:
+    workflows: [Validate runners]
+    types: [completed]
+
+permissions:
+  contents: read
+  actions: read
+  checks: read
+  pull-requests: write
+
+concurrency:
+  group: comment-validation-${{ github.event.workflow_run.head_repository.full_name }}-${{ github.event.workflow_run.head_branch }}
+  cancel-in-progress: false
+
+jobs:
+  comment:
+    name: Comment on the pull request
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const commentValidationResult = require('./.github/scripts/comment_validation.js');
+            await commentValidationResult({ github, context, core });
