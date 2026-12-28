@@ -48,6 +48,7 @@ header select.language-select:hover {
 header svg.github-icon {
   width: 24px;
   height: 24px;
+  display: block;
 }
 
 header svg.github-icon path {
@@ -64,6 +65,7 @@ div.main {
 
 div.summary {
   margin: 40px auto;
+  padding: 0 16px;
 }
 
 p.title {
@@ -190,6 +192,7 @@ div.runner-preview {
 div.runner-preview img {
   height: 54px;
   max-width: 100%;
+  object-fit: contain;
 }
 
 p.runner-name {
