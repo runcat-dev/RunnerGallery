@@ -1,0 +1,19 @@
+{
+  "author": "Simone Sun (simonexsun)",
+  "displayName": {
+    "en": "Fat Lizard",
+    "de": "Dicke Echse",
+    "es": "Lagarto gordo",
+    "fr": "Lézard dodu",
+    "ja": "ぽっちゃりトカゲ",
+    "ko": "통통한 도마뱀",
+    "ru": "Толстая ящерица",
+    "vi": "Thằn lằn béo",
+    "zh-Hans": "胖蜥蜴",
+    "zh-Hant": "胖蜥蜴"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}

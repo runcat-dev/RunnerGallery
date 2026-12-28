@@ -19,6 +19,40 @@ There are two reasons for this:
 Some runners revived from classic RunCat, such as Golden Cat and Flash Cat, do resemble other runners.
 They are an exception, made for people who had purchased them in the classic app, and not a precedent for new submissions.
 
+### How Runners Are Selected
+
+Meeting the requirements in this document is necessary, but it does not guarantee acceptance.
+The maintainer makes the final decision on every runner, and personal taste is part of that decision.
+
+A runner is more likely to be accepted if it has:
+
+- **The feel of RunCat**: a playful, simplified drawing made of flat shapes. This matters most for color runners: a few flat colors suit RunCat better than gradients, realistic shading, or a 3D-rendered look. Both pixel art and smooth outlines are fine.
+- **Convincing motion**: a running character should really look like it is running, and a flying one like it is flying. However simplified the character is, its legs should take turns stepping forward, or its wings should flap smoothly, without breaking anywhere in the loop.
+- **A distinctive idea**: a simple motif without a twist, such as a bouncing ball, is usually declined.
+- **Visibility**: the motion should be easy to notice at menu bar size.
+- **Economy of frames**: the motion should come across in as few frames as possible. People are surprisingly good at filling in the gaps between frames, and the maintainer has always treated finding the bare minimum as a kind of sport.
+
+Conversely, the more frames a runner has, the more outstanding it needs to be.
+RunCat Neo keeps every frame in memory at all times, and this repository has to store every image, so a high frame count has to be worth its cost.
+
+A small story within the loop is not required, but it makes a strong impression.
+In [Alien Wave](runners/alien-wave/preview.png), a cannon shoots down the invaders one by one, and in [Star Snacker](runners/star-snacker/preview.png), a planet catches a star and enjoys eating it.
+
+The bar has risen as the gallery has grown and submissions have increased.
+Some existing runners were accepted when there were far fewer submissions, and might not be accepted today.
+An existing runner is therefore not a precedent for accepting a new one.
+
+### Ask First If You Are Unsure
+
+Please open a [Runner Request](https://github.com/runcat-dev/RunnerGallery/issues/new?template=runner-request.yml) before a Pull Request if:
+
+- You are not sure whether your runner would be accepted.
+- You have an idea but have not made the animation yet.
+
+A short description is enough, and a rough sketch helps.
+It is hard to turn down a runner that someone has already put work into, so the maintainer would much rather talk about the idea first.
+A positive reply is not a promise of acceptance, because the final decision depends on the finished animation.
+
 ## How to Add a Runner
 
 ### 1. Choose a runner name
@@ -49,12 +83,23 @@ Frame requirements:
 
 - Format: PNG, not interlaced
 - File name: `<runner-name>-frame-<N>.png`, numbered consecutively from `0`
-- Count: between 2 and 30 frames
+- Count: between 2 and 30 frames (the more frames, the [higher the bar](#how-runners-are-selected))
 - Height: exactly 36px
 - Width: between 10px and 100px
 - All frames must have the same size
+- No empty margin on the left or right (see [Cropping the margins](#cropping-the-margins))
+- Use as much of the 36px height as the motion allows
 - A transparent background is recommended
 - `frames/` must contain nothing but the frames — no Finder-generated files such as `.DS_Store` or `._*`
+
+##### Cropping the margins
+
+Menu bar space is precious, and RunCat Neo already adds its own padding around a runner.
+Crop the left and right margins completely, in both `frames/` and `preview.png`.
+
+Do not crop each frame to its own drawing, because the frames would end up with different widths and the runner would shake from side to side.
+Instead, overlay all the frames, find the area that covers the drawing in every one of them, and crop every frame to that same area.
+A single frame may still have empty space beside the drawing, as long as another frame uses that space.
 
 #### `metadata.json`
 
@@ -91,16 +136,19 @@ If you are not fluent in some of them, a machine translation is fine.
 
 | tag | meaning |
 |---|---|
-| `animal` | Any living creature, including fictional ones (excludes human-shaped characters) |
+| `animal` | Real animals, including extinct ones and anthropomorphized ones |
 | `dog` | Dogs. Requires `animal` as well |
-| `object` | Inanimate objects, tools, geometric shapes |
+| `human` | People, human-shaped figures, and human body parts |
+| `fantasy` | Beings that do not exist in reality: ghosts, aliens, monsters, and objects or celestial bodies with a face or limbs |
+| `object` | Inanimate objects without a face or limbs, tools, geometric shapes |
 | `mechanism` | Moving mechanical devices. Requires `object` as well |
 | `fitness` | Exercise or workout-themed runners |
 
 Guidelines:
 
 - A runner PR may only use tags from the table above. If nothing fits, use an empty array `[]`.
-- Human-shaped characters do not receive `animal`.
+- Choose one of `animal`, `human`, `fantasy`, or `object` based on the main subject. Combine them only when the runner has two equally prominent subjects, such as a reindeer pulling a sleigh.
+- Real objects shaped like an animal, such as a rubber duck, receive `object`.
 - Prefer fewer tags when unsure. Extra tags can always be added later.
 - A new tag must be proposed in its own PR, separate from any runner PR. That PR updates this table, `KNOWN_TAGS` in both `.github/scripts/validate_runners.py` and `script.js`, and the tag's label for every language in `i18n.js`.
 
@@ -109,8 +157,7 @@ Guidelines:
 An animated PNG (APNG) used for the gallery preview:
 
 - Format: APNG, not interlaced (a static PNG will not animate in the gallery)
-- Height: 36px
-- Width: at most 100px
+- Size: the same as the frames, with the same margins cropped
 - Frame duration: the same for every frame
 
 RunCat Neo's APNG playback requires evenly timed frames.
@@ -138,7 +185,7 @@ It is set automatically when your Pull Request is merged, and RunCat Neo uses it
 
 ### 4. Check your runner locally
 
-Every Pull Request is automatically checked: `frames/` must contain nothing but your frames, and every image must be a genuine, fully decodable PNG.
+Every Pull Request is automatically checked: `frames/` must contain nothing but your frames, every image must be a genuine, fully decodable PNG, and the left and right margins must be cropped.
 You can run exactly the same checks yourself before pushing, so that you do not have to wait for CI:
 
 ```sh
@@ -151,8 +198,12 @@ Anything it reports tells you which file is at fault and what to change.
 ### 5. Open a Pull Request
 
 Add only one runner per Pull Request.
-If you want to add several runners, open a separate Pull Request for each one.
 A Pull Request that bundles multiple runners cannot be reviewed and will be closed.
+
+Each person may have only one runner Pull Request open at a time, including drafts.
+If you want to add several runners, wait until your current Pull Request is merged or closed before opening the next one.
+Going through one review from start to finish shows you what the maintainer looks for, and you can apply it to your next runner.
+Any additional runner Pull Requests opened in the meantime will be closed, but you are welcome to submit them again when their turn comes.
 
 1. Fork this repository and create a branch.
 2. Commit your runner files and the manifest change.

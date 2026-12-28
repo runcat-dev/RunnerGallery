@@ -33,7 +33,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 OUTPUT_DIRECTORY = "_site"
-STATIC_FILES = ("index.html", "script.js", "style.css", "i18n.js")
+STATIC_FILES = ("index.html", "script.js", "style.css", "i18n.js", "images/og_thumbnail.png")
 MANIFEST_PATH = "runners/manifest.json"
 FIXED_TIMESTAMP = (1980, 1, 1, 0, 0, 0)
 REGULAR_FILE_ATTRIBUTES = 0o100644 << 16
@@ -176,7 +176,9 @@ def build_site(root: Path, is_preview: bool) -> list[str]:
     output.mkdir()
 
     for filename in STATIC_FILES:
-        shutil.copy2(root / filename, output / filename)
+        destination = output / filename
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(root / filename, destination)
 
     (output / "runners").mkdir()
     (output / MANIFEST_PATH).write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

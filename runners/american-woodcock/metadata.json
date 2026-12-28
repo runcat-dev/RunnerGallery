@@ -1,0 +1,19 @@
+{
+  "author": "w71800",
+  "displayName": {
+    "en": "American Woodcock",
+    "de": "Kanadaschnepfe",
+    "es": "Chocha americana",
+    "fr": "Bécasse d’Amérique",
+    "ja": "アメリカヤマシギ",
+    "ko": "아메리카도요",
+    "ru": "Американский вальдшнеп",
+    "vi": "Dẽ gà Mỹ",
+    "zh-Hans": "美洲丘鹬",
+    "zh-Hant": "美洲鷸"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}

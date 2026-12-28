@@ -13,5 +13,7 @@
     "zh-Hant": "金屬吉他手"
   },
   "type": "monochrome",
-  "tags": []
+  "tags": [
+    "human"
+  ]
 }

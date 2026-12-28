@@ -1,0 +1,19 @@
+{
+  "author": "Dylan Perdigao (dylanperdigao)",
+  "displayName": {
+    "en": "Cockatiel",
+    "de": "Nymphensittich",
+    "es": "Ninfa",
+    "fr": "Calopsitte",
+    "ja": "オカメインコ",
+    "ko": "왕관앵무",
+    "ru": "Корелла",
+    "vi": "Vẹt mào",
+    "zh-Hans": "玄凤鹦鹉",
+    "zh-Hant": "玄鳳鸚鵡"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal"
+  ]
+}
