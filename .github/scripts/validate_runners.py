@@ -310,6 +310,42 @@ def check_png(
     return width, height
 
 
+def check_horizontal_margins(images: list[bytes], label: str, path: str, runner: str, report: Report) -> None:
+    lefts: list[int] = []
+    rights: list[int] = []
+    width = 0
+    for data in images:
+        with Image.open(io.BytesIO(data)) as image:
+            if image.info.get("interlace"):
+                return
+            width = image.width
+            for index in range(getattr(image, "n_frames", 1)):
+                image.seek(index)
+                drawn_area = image.convert("RGBA").getchannel("A").getbbox()
+                if drawn_area is not None:
+                    lefts.append(drawn_area[0])
+                    rights.append(drawn_area[2])
+    if not lefts:
+        report.error(runner, path, f"{label} is completely transparent.")
+        return
+
+    left_margin = min(lefts)
+    right_margin = width - max(rights)
+    cropped_width = width - left_margin - right_margin
+    if cropped_width == width or width <= MIN_WIDTH:
+        return
+    if cropped_width < MIN_WIDTH:
+        advice = f"Crop every frame to the same {MIN_WIDTH}px-wide area, the minimum width."
+    else:
+        advice = f"Crop every frame to the same {cropped_width}px-wide area."
+    report.error(
+        runner,
+        path,
+        f"{label} has an empty margin that no frame uses: {left_margin}px on the left and {right_margin}px on "
+        f"the right. {advice} Do not crop each frame separately, or the runner will shake from side to side.",
+    )
+
+
 def classify_unexpected_frame_file(filename: str, runner: str) -> str:
     """The reason a file is rejected, phrased so several files sharing a
     reason can be reported together. Contributors hit these in batches — a
@@ -389,10 +425,12 @@ def validate_frames(root: Path, name: str, frame_paths: list[str], report: Repor
         return
 
     sizes: dict[tuple[int, int], str] = {}
+    decodable_frames: list[bytes] = []
     for index in sorted(frames):
         filename, path = frames[index]
+        data = (root / path).read_bytes()
         size = check_png(
-            (root / path).read_bytes(),
+            data,
             label=f"Frame `{filename}`",
             path=path,
             runner=name,
@@ -415,10 +453,13 @@ def validate_frames(root: Path, name: str, frame_paths: list[str], report: Repor
                 f"Frame `{filename}` is {width}px wide. Frames must be between {MIN_WIDTH}px and {MAX_WIDTH}px wide.",
             )
         sizes.setdefault(size, filename)
+        decodable_frames.append(data)
 
     if len(sizes) > 1:
         listed = ", ".join(f"{w}x{h} (e.g. `{filename}`)" for (w, h), filename in sorted(sizes.items()))
         report.error(name, directory_path, f"Frames have different sizes: {listed}. All frames must share one size.")
+    elif len(decodable_frames) == len(frames):
+        check_horizontal_margins(decodable_frames, "`frames/`", directory_path, name, report)
 
 
 def validate_metadata(root: Path, name: str, report: Report) -> None:
@@ -571,6 +612,7 @@ def validate_preview(root: Path, name: str, report: Report) -> None:
         report.error(name, path, f"`preview.png` is {width}x{height}. It must be exactly {FRAME_HEIGHT}px tall.")
     if width > MAX_WIDTH:
         report.error(name, path, f"`preview.png` is {width}px wide. It must be at most {MAX_WIDTH}px wide.")
+    check_horizontal_margins([data], "`preview.png`", path, name, report)
 
 
 def validate_directory_contents(name: str, tracked: dict[str, str], report: Report) -> tuple[set[str], list[str]]:
