@@ -21,6 +21,7 @@
 - [ ] The runner does NOT contain third-party intellectual property (e.g., Pokémon, Mario, or other copyrighted/trademarked characters).
 - [ ] Files are placed at `runners/<runner-name>/` as `frames/`, `metadata.json`, and `preview.png`.
 - [ ] All frames are PNG files in `frames/` named `<runner-name>-frame-<N>.png` (numbered from 0), between 2 and 30 frames, with a height of exactly 36px, a width between 10px and 100px, and all frames share the same size.
+- [ ] The left and right margins are fully cropped in both `frames/` and `preview.png`, with every frame cropped to the same area.
 - [ ] `frames/` contains only the frames — no `.DS_Store` or `._*` files.
 - [ ] `metadata.json` contains the correct `author`, `displayName` (in all 10 languages), `type` (`monochrome` or `color`), and `tags`.
 - [ ] `tags` only uses existing tags, or is empty if none fits. New tags are proposed in a separate PR.
