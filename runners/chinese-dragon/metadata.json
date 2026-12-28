@@ -1,0 +1,19 @@
+{
+  "author": "Lens Monk (FrankIndie)",
+  "displayName": {
+    "en": "Chinese Dragon",
+    "de": "Chinesischer Drache",
+    "es": "Dragón chino",
+    "fr": "Dragon chinois",
+    "ja": "龍",
+    "ko": "용",
+    "ru": "Китайский дракон",
+    "vi": "Rồng",
+    "zh-Hans": "龙",
+    "zh-Hant": "龍"
+  },
+  "type": "monochrome",
+  "tags": [
+    "fantasy"
+  ]
+}
