@@ -1,0 +1,19 @@
+{
+  "author": "Syuto Yoshida (eyescreamm)",
+  "displayName": {
+    "en": "Sound Wave",
+    "de": "Schallwelle",
+    "es": "Onda sonora",
+    "fr": "Onde sonore",
+    "ja": "音波",
+    "ko": "음파",
+    "ru": "Звуковая волна",
+    "vi": "Sóng âm",
+    "zh-Hans": "声波",
+    "zh-Hant": "聲波"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object"
+  ]
+}
