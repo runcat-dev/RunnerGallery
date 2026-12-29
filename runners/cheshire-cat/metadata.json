@@ -1,0 +1,19 @@
+{
+  "author": "Xin Yi (znyi)",
+  "displayName": {
+    "en": "Cheshire Cat",
+    "de": "Grinsekatze",
+    "es": "Gato de Cheshire",
+    "fr": "Chat du Cheshire",
+    "ja": "チェシャ猫",
+    "ko": "체셔 고양이",
+    "ru": "Чеширский кот",
+    "vi": "Mèo Cheshire",
+    "zh-Hans": "柴郡猫",
+    "zh-Hant": "柴郡貓"
+  },
+  "type": "color",
+  "tags": [
+    "fantasy"
+  ]
+}
