@@ -1,0 +1,19 @@
+{
+  "author": "jyongyong",
+  "displayName": {
+    "en": "Sky Dancer",
+    "de": "Winkemann",
+    "es": "Muñeco inflable bailarín",
+    "fr": "Danseur gonflable",
+    "ja": "スカイダンサー",
+    "ko": "풍선인형",
+    "ru": "Аэромен",
+    "vi": "Bù nhìn hơi nhảy múa",
+    "zh-Hans": "充气舞者",
+    "zh-Hant": "充氣舞者"
+  },
+  "type": "monochrome",
+  "tags": [
+    "object"
+  ]
+}
