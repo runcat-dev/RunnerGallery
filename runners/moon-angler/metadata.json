@@ -1,0 +1,19 @@
+{
+  "author": "Moshe Cohen (moshecc)",
+  "displayName": {
+    "en": "Moon Angler",
+    "de": "Mondangler",
+    "es": "Luna pescadora",
+    "fr": "Lune pêcheuse",
+    "ja": "星釣りの月",
+    "ko": "별 낚는 달",
+    "ru": "Луна-рыболов",
+    "vi": "Trăng câu sao",
+    "zh-Hans": "钓星星的月亮",
+    "zh-Hant": "釣星星的月亮"
+  },
+  "type": "monochrome",
+  "tags": [
+    "fantasy"
+  ]
+}
