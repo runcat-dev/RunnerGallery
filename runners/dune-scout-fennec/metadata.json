@@ -1,0 +1,19 @@
+{
+  "author": "rokmc1893",
+  "displayName": {
+    "en": "Dune Scout Fennec",
+    "ko": "사막여우",
+    "de": "Wüstenfuchs",
+    "es": "Fénec",
+    "fr": "Fennec",
+    "ja": "フェネック",
+    "ru": "Фенек",
+    "vi": "Cáo tai to",
+    "zh-Hans": "耳廓狐",
+    "zh-Hant": "耳廓狐"
+  },
+  "type": "color",
+  "tags": [
+    "animal"
+  ]
+}
