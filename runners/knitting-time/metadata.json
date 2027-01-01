@@ -1,0 +1,19 @@
+{
+  "author": "Maggie (maggieight)",
+  "displayName": {
+    "en": "Knitting Time",
+    "de": "Strickzeit",
+    "es": "Hora de tejer",
+    "fr": "Temps de tricot",
+    "ja": "編み物の時間",
+    "ko": "뜨개질 시간",
+    "ru": "Время вязания",
+    "vi": "Giờ đan len",
+    "zh-Hans": "编织时光",
+    "zh-Hant": "編織時光"
+  },
+  "type": "color",
+  "tags": [
+    "object"
+  ]
+}
