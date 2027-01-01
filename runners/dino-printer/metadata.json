@@ -1,0 +1,21 @@
+{
+  "author": "davidy1402 (with OpenAI Codex)",
+  "displayName": {
+    "en": "Dino Printer",
+    "de": "Dino-Drucker",
+    "es": "Impresora de dinos",
+    "fr": "Imprimante à dinos",
+    "ja": "恐竜プリンター",
+    "ko": "공룡 프린터",
+    "ru": "Динопринтер",
+    "vi": "Máy in khủng long",
+    "zh-Hans": "恐龙打印机",
+    "zh-Hant": "恐龍印表機"
+  },
+  "type": "monochrome",
+  "tags": [
+    "animal",
+    "object",
+    "mechanism"
+  ]
+}
