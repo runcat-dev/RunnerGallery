@@ -1,0 +1,17 @@
+{
+  "author": "Alex Lee (AlexLee24)",
+  "displayName": {
+    "en": "Flapjack Octopus",
+    "de": "Pfannkuchenkrake",
+    "es": "Pulpo tortita",
+    "fr": "Pieuvre crêpe",
+    "ja": "メンダコ",
+    "ko": "멘다코",
+    "ru": "Осьминог-блинчик",
+    "vi": "Bạch tuộc bánh kếp",
+    "zh-Hans": "面蛸",
+    "zh-Hant": "面蛸"
+  },
+  "type": "color",
+  "tags": ["animal"]
+}
